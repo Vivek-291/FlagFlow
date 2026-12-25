@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlagFlow.API/FlagFlow.API.csproj" />
+    <Project Path="src/FlagFlow.DemoApp/FlagFlow.DemoApp.csproj" />
+    <Project Path="src/FlagFlow.Sdk/FlagFlow.Sdk.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FlagFlow.Tests/FlagFlow.Tests.csproj" />
+  </Folder>
+</Solution>
